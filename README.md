@@ -1,5 +1,4 @@
-# Orça_IA-Obras
-Sistema inteligente de captação e qualificação de orçamentos para construção civil utilizando Make, Gemini AI, Tally Forms e Google Sheets.
+
 # 🏗️ OrçaIA Obras
 
 Sistema inteligente de captação, qualificação e organização de solicitações de orçamento para construção civil utilizando Inteligência Artificial.
